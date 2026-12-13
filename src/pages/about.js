@@ -78,8 +78,8 @@ const AboutPage = ({ data }) => {
 
           <p className="i-5 mt-4 pt-2">
             Today I am a Senior Software Engineer (DevOps) and Application
-            Manager Deputy at SIX in Zurich, where I am also Technical Lead and
-            Scrum Master of a 12-person team. In my
+            Manager Deputy at SIX in Zurich, where I am also Technical Lead,
+            Scrum Master and DevOps of a 12-person team. In my
             personal projects I enjoy TypeScript, React and building with
             Claude.
           </p>
