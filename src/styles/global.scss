@@ -139,3 +139,46 @@ body {
 p {
   font-size: 1.1rem;
 }
+
+/** Resume printing */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  html,
+  body {
+    font-size: 10.5pt !important;
+    line-height: 1.4 !important;
+  }
+  nav,
+  .navbar,
+  .footer,
+  header .icons,
+  header a {
+    display: none !important;
+  }
+  .print-only {
+    display: block;
+  }
+  h1 { font-size: 20pt; }
+  h2 { font-size: 14pt; }
+  h4 { font-size: 11.5pt; }
+  h5 { font-size: 10pt; }
+  .work-history h2 { font-size: 12.5pt; }
+  .project-link .row > [class*="col"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .project-link { break-inside: avoid; }
+  .resume-tags { display: none; }
+  .app-container div,
+  header { padding-top: 0 !important; margin-top: 0 !important; }
+  header { margin-bottom: 6pt !important; }
+  hr { margin: 6pt 0; }
+  .resume-extra li { margin: 0; }
+}

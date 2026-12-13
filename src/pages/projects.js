@@ -13,7 +13,7 @@ const ProjectsPage = ({ data }) => {
   return (
     <PageLayout>
       <SEO title="Projects" />
-      <PageTitle title="Projects (**dummy data, to be updated**)" />
+      <PageTitle title="Projects" />
       <Container className="text-start">
         <section>
           {allProjects.map(({ node }) => (

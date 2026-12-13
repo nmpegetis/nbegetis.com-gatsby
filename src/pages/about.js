@@ -71,25 +71,17 @@ const AboutPage = ({ data }) => {
 
           <p className="i-5 mt-4 pt-2">
             As a {occupation} I’ve been designing and writing code since my late
-            teens (that period seems further and further away now!). So far,
-            I’ve avoided to put myself under one label — to specialize in one
-            thing only — and instead gone for this Jack of all Trades role in
-            the various teams I’ve had the pleasure of working with. But doing
-            so for that long I gained a good experience as a generalist in
-            anything that has to do with data analysis, visualiations, business
-            intelligence, product, machine learning and deep learning. I
-            specialize, though, in software development for the mobile-web, both
-            in front and backend. In the latest years, I work as a Senior{" "}
-            {occupation} in financial sector. I have worked in startups and in
-            big-companies, in small research teams with loose product focus and
-            in large tight teams with laser focus on the mission. I’ve loved and
-            love being part of that career journey.
+            teens. I have worked in startups and big companies, in small
+            research teams and in large tight teams, and for more than 8 years
+            in the financial sector.
           </p>
 
           <p className="i-5 mt-4 pt-2">
-            Currently, at my job, I develop in Typescript and Angular for the
-            frontend, while also in Java for the backend, and in my latest
-            personal projects I enjoy React and GraphQL.
+            Today I am a Senior Software Engineer (DevOps) and Application
+            Manager Deputy at SIX in Zurich, where I am also Technical Lead and
+            Scrum Master of a 12-person team. In my
+            personal projects I enjoy TypeScript, React and building with
+            Claude.
           </p>
 
           <p className="i-5 mt-4 pt-2">
@@ -126,11 +118,11 @@ const AboutPage = ({ data }) => {
             don’t know if it is going to work. I’d love to get your emails and
             tell me about you. Reach me at{" "}
             <a
-              href="mailto:begetis@protonmail.com"
+              href="mailto:nmpegetis@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
             >
-              begetis@protonmail.com
+              nmpegetis@gmail.com
             </a>{" "}
             about anything. 👋
           </p>
@@ -145,7 +137,7 @@ const AboutPage = ({ data }) => {
                   like what you <Link to="/resume">see</Link>, let's get
                   in&nbsp;
                   <a
-                    href="mailto:begetis@protonmail.com"
+                    href="mailto:nmpegetis@gmail.com"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

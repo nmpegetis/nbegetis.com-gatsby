@@ -20,7 +20,7 @@ const CompanyCard = ({ frontmatter, image }) => {
         <h5 className="text-muted">{location}</h5>
         <h4 className="mt-2">{position}</h4>
         <h5 className="text-muted mt-2">
-          {startDate}-{endDate}
+          {startDate} – {endDate || "Present"}
         </h5>
       </div>
     </Container>
@@ -44,7 +44,7 @@ const WorkHistory = ({ html, frontmatter = {}, image }) => {
       <Row>
         <Col className="col-md-4 col-1"></Col>
         <Col className="col-md-8 col-1">
-          <div className="d-inline-flex">
+          <div className="d-flex flex-wrap">
             {(frontmatter.tags || []).map(tag => (
               <Badge key={tag} pill className="mr-2 p-0 px-3 resume-tags">
                 <h4>
