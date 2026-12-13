@@ -2,7 +2,7 @@
 company: "Credit Suisse"
 location: "Zurich, Switzerland"
 position: "Senior Fullstack Software Engineer (AVP)"
-tags: ["Java 8", "Angular", "AngularJS", "TypeScript", "React", "Oracle PL/SQL", "Jenkins"]
+tags: []
 startDate: "2019-10-01"
 endDate: "2021-06-30"
 ---

@@ -2,7 +2,7 @@
 company: "Eurobank"
 location: "Athens, Greece"
 position: "Senior Fullstack Software Engineer"
-tags: ["React", "Redux", "TypeScript", "Node.js"]
+tags: []
 startDate: "2018-01-01"
 endDate: "2019-09-30"
 ---

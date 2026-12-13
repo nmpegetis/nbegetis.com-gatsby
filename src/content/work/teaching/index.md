@@ -2,7 +2,7 @@
 company: "National and Kapodistrian University of Athens (NKUA)"
 location: "Athens, Greece"
 position: "Teaching Assistant"
-tags: ["HCI", "Algorithms", "C++"]
+tags: []
 startDate: "2011-09-01"
 endDate: "2016-06-30"
 ---

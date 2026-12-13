@@ -2,7 +2,7 @@
 company: "WotchMe"
 location: "Athens, Greece"
 position: "Product Owner & Head of Development"
-tags: ["Startup", "Product", "Tourism"]
+tags: []
 startDate: "2016-02-01"
 endDate: "2018-01-31"
 ---

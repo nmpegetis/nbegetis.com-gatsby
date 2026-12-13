@@ -2,7 +2,7 @@
 company: "OpenAIRE and CHESS"
 location: "Athens, Greece"
 position: "Software Engineer & Research Assistant (Machine Learning)"
-tags: ["Machine Learning", "Research", "EU-funded"]
+tags: []
 startDate: "2012-09-01"
 endDate: "2016-06-30"
 ---

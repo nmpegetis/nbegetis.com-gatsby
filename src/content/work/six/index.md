@@ -2,7 +2,7 @@
 company: "SIX Repo AG"
 location: "Zurich, Switzerland"
 position: "Senior Software Engineer (DevOps) – Application Manager Deputy (Technical Lead & Scrum Master and DevOps, Level 5)"
-tags: ["Java 21", "Angular", "TypeScript", "Oracle PL/SQL", "OpenShift", "GitLab CI/CD", "Argo CD"]
+tags: []
 startDate: "2021-07-01"
 ---
 
